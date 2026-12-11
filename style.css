@@ -1,4 +1,4 @@
-/* Site de Do Ré Mi Dis : couleurs et polices de l'appli, sans aucune ressource extérieure. */
+/* Site de Fa Si La Do Ré : couleurs et polices de l'appli, sans aucune ressource extérieure. */
 
 @font-face {
   font-family: "Baloo 2";
@@ -173,6 +173,9 @@ a:hover { text-decoration-thickness: 2px; }
   gap: 18px;
   margin: 24px 0;
 }
+
+/* Les écrans tenus droit (les menus), plus étroits : quatre par ligne, deux sur un téléphone. */
+.shots-tall { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); }
 
 .shots figure { margin: 0; }
 

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Une portée, trois notes de couleur qui montent (une note nouvelle à la fois). -->
+  <rect x="6" y="22" width="116" height="84" rx="14" fill="#ffffff" stroke="#2b2340" stroke-width="5"/>
+  <g stroke="#2b2340" stroke-width="3" stroke-linecap="round">
+    <path d="M18 44 H110"/><path d="M18 54 H110"/><path d="M18 64 H110"/><path d="M18 74 H110"/><path d="M18 84 H110"/>
+  </g>
+  <g stroke="#2b2340" stroke-width="3">
+    <ellipse cx="40" cy="84" rx="8.5" ry="6.5" transform="rotate(-20 40 84)" fill="#e5484d"/>
+    <ellipse cx="66" cy="69" rx="8.5" ry="6.5" transform="rotate(-20 66 69)" fill="#f2c230"/>
+    <ellipse cx="92" cy="54" rx="8.5" ry="6.5" transform="rotate(-20 92 54)" fill="#17a2a6"/>
+  </g>
+  <g stroke="#2b2340" stroke-width="3.5" stroke-linecap="round">
+    <path d="M47.5 82 V54"/><path d="M73.5 67 V39"/><path d="M99.5 52 V24"/>
+  </g>
+</svg>
